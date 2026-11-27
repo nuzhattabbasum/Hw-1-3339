@@ -1,0 +1,8 @@
+input, select { max-width: 100%; box-sizing: border-box; }
+label + input, label + select, input + button, select + button { margin-inline-start: 0.25em; }
+select { min-width: min(14rem, 100%); }
+#enroll-student { min-width: min(9rem, 100%); }
+nav a { color: #551a8b; }
+:focus-visible { outline: 2px solid #005fcc; outline-offset: 2px; }
+.table-scroll { max-width: 100%; overflow-x: auto; }
+.error { color: #9d1720; }
